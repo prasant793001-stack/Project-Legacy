@@ -1,6 +1,6 @@
 # LEGACY
 
-*I am the hero of my life.*
+*You are the hero of your life.*
 
 LEGACY is a premium memory-vault website: four vaults (diary, audio, photos, limited video), a 16-character key with a downloadable recovery card, delivery by phone code plus key, and time-capsule messages that open on a date, at an age, or when you are gone. Ivory, midnight blue and gold.
 

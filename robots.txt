@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prasant793001-stack.github.io/Project-Legacy/sitemap.xml
